@@ -102,7 +102,7 @@
             "open_issues": 4,
             "owner": "Reinisch",
             "repo": "Darkest-Dungeon-Unity",
-            "stars": 1403,
+            "stars": 1405,
             "topics": [
               "dungeon",
               "game",
@@ -269,7 +269,7 @@
             "open_issues": 3,
             "owner": "coconauts",
             "repo": "startcraft-unity3d",
-            "stars": 718,
+            "stars": 719,
             "topics": []
           },
           "first_seen": "2026-08-28T20:10:50.773Z"
@@ -296,7 +296,7 @@
             "open_issues": 90,
             "owner": "Unity-Technologies",
             "repo": "XR-Interaction-Toolkit-Examples",
-            "stars": 1318,
+            "stars": 1319,
             "topics": []
           },
           "first_seen": "2026-08-28T20:10:50.773Z"
@@ -390,7 +390,7 @@
             "open_issues": 89,
             "owner": "SebLague",
             "repo": "Path-Creator",
-            "stars": 2101,
+            "stars": 2102,
             "topics": []
           },
           "first_seen": "2026-08-28T20:10:50.773Z"
@@ -411,7 +411,7 @@
             "open_issues": 9,
             "owner": "ManlyMarco",
             "repo": "RuntimeUnityEditor",
-            "stars": 1135,
+            "stars": 1137,
             "topics": [
               "bepinex",
               "debugging-tool",
@@ -838,7 +838,7 @@
             "open_issues": 51,
             "owner": "Kavex",
             "repo": "GameDev-Resources",
-            "stars": 7231,
+            "stars": 7232,
             "topics": [
               "2d",
               "2d-framework",
@@ -914,8 +914,8 @@
             "id": 78371780,
             "language": null,
             "license": "Unlicense",
-            "last_commit": "2026-11-26T04:22:03Z",
-            "open_issues": 4,
+            "last_commit": "2026-11-30T11:20:36Z",
+            "open_issues": 1,
             "owner": "insthync",
             "repo": "awesome-unity3d",
             "stars": 2755,
@@ -981,7 +981,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T16:54:19.064Z",
+    "last_updated": "2026-11-30T21:19:21.873Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Unity games! 🎮",
