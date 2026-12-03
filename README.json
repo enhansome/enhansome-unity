@@ -135,7 +135,7 @@
             "open_issues": 17,
             "owner": "OpenHogwarts",
             "repo": "hogwarts",
-            "stars": 843,
+            "stars": 842,
             "topics": [
               "game",
               "harry",
@@ -269,7 +269,7 @@
             "open_issues": 3,
             "owner": "coconauts",
             "repo": "startcraft-unity3d",
-            "stars": 719,
+            "stars": 720,
             "topics": []
           },
           "first_seen": "2026-08-28T20:10:50.773Z"
@@ -296,7 +296,7 @@
             "open_issues": 90,
             "owner": "Unity-Technologies",
             "repo": "XR-Interaction-Toolkit-Examples",
-            "stars": 1318,
+            "stars": 1319,
             "topics": []
           },
           "first_seen": "2026-08-28T20:10:50.773Z"
@@ -411,7 +411,7 @@
             "open_issues": 9,
             "owner": "ManlyMarco",
             "repo": "RuntimeUnityEditor",
-            "stars": 1137,
+            "stars": 1139,
             "topics": [
               "bepinex",
               "debugging-tool",
@@ -662,7 +662,7 @@
             "open_issues": 3,
             "owner": "YarnSpinnerTool",
             "repo": "YarnSpinner",
-            "stars": 2886,
+            "stars": 2887,
             "topics": [
               "dialogue",
               "dialogue-manager",
@@ -968,7 +968,7 @@
             "open_issues": 3,
             "owner": "netpyoung",
             "repo": "awesome-unity-free",
-            "stars": 205,
+            "stars": 206,
             "topics": [
               "awesome",
               "unity3d"
@@ -981,7 +981,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T05:42:35.750Z",
+    "last_updated": "2026-12-03T10:09:29.165Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Unity games! 🎮",
@@ -993,7 +993,7 @@
       "open_issues": 10,
       "owner": "proyecto26",
       "repo": "awesome-unity",
-      "stars": 1465,
+      "stars": 1464,
       "topics": [
         "awesome-list",
         "awesome-lists",
